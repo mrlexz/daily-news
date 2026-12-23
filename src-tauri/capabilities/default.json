@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Giao diện chỉ cần nhận sự kiện; mọi thao tác khác đi qua lệnh Rust.",
+  "windows": ["popover", "main"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}
